@@ -1,1 +1,5 @@
-Welcome to the arch-cases wiki!
+Список кейсов:
+1. Zero Downtime Deployment
+1. Feature toggling
+1. Надежность 99, 99.9, 99.99 в чем разница, что необходимо сделать чтобы достичь
+1. Трассировка вызовов
