@@ -1,0 +1,1 @@
+1. Подготовка к system design interview, примеры решения задач: https://www.youtube.com/watch?v=J_Ad9BG84oI
