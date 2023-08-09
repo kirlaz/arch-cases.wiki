@@ -1,0 +1,1 @@
+https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/how-enterprise-architects-need-to-evolve-to-survive-in-a-digital-world#/
