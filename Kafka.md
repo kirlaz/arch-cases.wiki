@@ -1,3 +1,4 @@
+Коротко об Apache Kafka
 https://arkhipenko.artinfuser.com/doc.php?doc=kafka
 
 Разбираемся в Apache Kafka: подборка полезных статей и кейсов
